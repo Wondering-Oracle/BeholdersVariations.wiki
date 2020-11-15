@@ -1,0 +1,3 @@
+A lot of the quartz variations are called "Vitric [Block]", meaning glass-like, and their crafting recipes often involve glass and their normal block in a 2x2 checkerboard pattern, currently vitric sandstone, red sandstone, and soulsandstone follow this pattern.
+
+Silicastone, the quartz sandstone variant, has a rather long crafting chain that starts with smelting nether pearls from nether quartz, and then crafting four of them into a block of silicastone. These pearls can be used to craft sand as well, with two pearls and two stone.
